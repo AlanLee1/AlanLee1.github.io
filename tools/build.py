@@ -620,9 +620,9 @@ page('palestras.html', 'Palestras — Alan Lee', 'Talks — Alan Lee',
 # (meta, title, detail, image, image background, credential url or None, action)
 CERTS = [
     (('Unity Technologies · 30 out 2025', 'Unity Technologies · Oct 30, 2025'), ('Unity Certified Associate: Programmer', 'Unity Certified Associate: Programmer'),
-     ('Válido até 30 out 2028.', 'Valid until Oct 30, 2028.'), 'unity-associate-programmer.png', 'badge', None, ('Verificar credencial', 'Verify credential')),
+     ('Válido até 30 out 2028.', 'Valid until Oct 30, 2028.'), 'unity-associate-programmer.png', 'badge', 'https://www.credly.com/badges/036c9825-c56a-4c47-ad7f-966e6c1909fb', ('Verificar credencial', 'Verify credential')),
     (('Cisco Networking Academy · 28 jul 2023', 'Cisco Networking Academy · Jul 28, 2023'), ('Introduction to Cybersecurity', 'Introduction to Cybersecurity'),
-     ('Curso concluído, nível estudante.', 'Course completed, student level.'), 'cisco-intro-cybersecurity.png', 'badge', None, ('Verificar credencial', 'Verify credential')),
+     ('Curso concluído, nível estudante.', 'Course completed, student level.'), 'cisco-intro-cybersecurity.png', 'badge', 'https://www.credly.com/badges/d39e2459-9015-4c03-866f-c0105895f3ed', ('Verificar credencial', 'Verify credential')),
     (('Mentorama · 27 dez 2022', 'Mentorama · Dec 27, 2022'), ('Unity do zero ao PRO', 'Unity from Zero to PRO'),
      ('30 módulos · 30 h de teoria · 70 h de prática.', '30 modules · 30 h of theory · 70 h of practice.'), 'mentorama-logo.svg', 'logo-dark', None, ('Ver certificado', 'View certificate')),
     (('Mentorama · 27 dez 2022', 'Mentorama · Dec 27, 2022'), ('C# para Jogos', 'C# for Games'),
