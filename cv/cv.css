@@ -24,6 +24,10 @@ h2 {
 h3 { margin: 0; font-size: 11pt; }
 
 p { margin: 0 0 4pt; }
+
+/* Justified body text. Header lines and one-line entries stay left-aligned. */
+section p, section li { text-align: justify; hyphens: auto; }
+header p, .meta, .skills li { text-align: left; }
 .meta { margin: 1pt 0 3pt; }
 .entry { margin-bottom: 8pt; break-inside: avoid; }
 

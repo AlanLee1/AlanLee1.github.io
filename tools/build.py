@@ -229,7 +229,7 @@ STACK = [
 
 JOBS = [
     ('briefcase', ('mar. 2022 — atual · Foz do Iguaçu, PR · Híbrido', 'Mar 2022 — present · Foz do Iguaçu, Brazil · Hybrid'),
-     ('Analista de Tecnologia da Informação · Itaipu Parquetec', 'Information Technology Analyst · Itaipu Parquetec')),
+     ('Analista de Sistemas · Itaipu Parquetec', 'Systems Analyst · Itaipu Parquetec')),
     ('cap', ('jan. 2023 — out. 2023', 'Jan 2023 — Oct 2023'),
      ('MBA em Arquitetura de Software e Soluções · Instituto de Gestão e Tecnologia da Informação', 'MBA in Software Architecture and Solutions · Instituto de Gestão e Tecnologia da Informação')),
     ('briefcase', ('jun. 2019 — mai. 2021', 'Jun 2019 — May 2021'),
