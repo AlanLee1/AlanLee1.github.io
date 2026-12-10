@@ -1,10 +1,22 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR" data-theme="light" data-lang="pt" data-title-pt="Alan Lee — Portfólio" data-title-en="Alan Lee — Portfolio" data-desc-en="Alan de Oliveira Lee — software developer, from the backend to real-time 3D. Digital twins, C#, .NET and Unity.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alan Lee — Portfólio</title>
-<meta name="description" content="Alan de Oliveira Lee — desenvolvedor de software, do backend ao 3D em tempo real.">
+<meta name="description" content="Alan de Oliveira Lee — desenvolvedor de software, do backend ao 3D em tempo real. Digital twins, C#, .NET e Unity.">
+<meta name="author" content="Alan de Oliveira Lee">
+<link rel="canonical" href="https://alanlee1.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alan Lee — Portfólio">
+<meta property="og:description" content="Alan de Oliveira Lee — desenvolvedor de software, do backend ao 3D em tempo real. Digital twins, C#, .NET e Unity.">
+<meta property="og:url" content="https://alanlee1.github.io/">
+<meta property="og:image" content="https://alanlee1.github.io/assets/img/home/foto.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f0f0e8">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <script src="js/theme-init.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,43 +27,44 @@
 <div class="page" id="topo">
 <svg class="page-bg" aria-hidden="true" focusable="false"><defs><pattern id="bgIso" width="60" height="34.64" patternUnits="userSpaceOnUse"><path d="M0 0L60 34.64M0 34.64L60 0" stroke="currentColor" fill="none" stroke-width="1"/></pattern><linearGradient id="bgFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="0.13" stop-color="#fff"/><stop offset="0.24" stop-color="#262626"/><stop offset="0.76" stop-color="#262626"/><stop offset="0.87" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="bgMask"><rect width="100%" height="100%" fill="url(#bgFade)"/></mask></defs><rect width="100%" height="100%" fill="url(#bgIso)" mask="url(#bgMask)" opacity="0.4"/></svg>
 
+<a class="skip-link" href="#conteudo"><span data-i18n="pt">Pular para o conteúdo</span><span data-i18n="en">Skip to content</span></a>
 <header class="site-header">
 <div class="container site-header__inner">
 <a href="#home" class="brand">Alan Lee</a>
-<nav class="main-nav" aria-label="Principal">
+<nav class="main-nav" aria-label="Principal" data-en-aria-label="Main">
 <a href="#home" data-spy="home" aria-current="location">Home</a>
-<a href="#sobre" data-spy="sobre">Sobre</a>
+<a href="#sobre" data-spy="sobre"><span data-i18n="pt">Sobre</span><span data-i18n="en">About</span></a>
 <a href="#stack" data-spy="stack">Stack</a>
-<a href="#trajetoria" data-spy="trajetoria">Trajetória</a>
-<a href="#portfolio" data-spy="portfolio">Portfólio</a>
-<a href="#contato" data-spy="contato">Contato</a>
+<a href="#trajetoria" data-spy="trajetoria"><span data-i18n="pt">Trajetória</span><span data-i18n="en">Journey</span></a>
+<a href="#portfolio" data-spy="portfolio"><span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></a>
+<a href="#contato" data-spy="contato"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
 </nav>
 <div class="header-tools">
-<div class="lang-toggle" role="group" aria-label="Idioma">
-<button type="button" data-lang="pt" aria-pressed="true">PT</button>
-<button type="button" data-lang="en" aria-pressed="false">EN</button>
+<div class="lang-toggle" role="group" aria-label="Idioma" data-en-aria-label="Language">
+<button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" title="Português">PT</button>
+<button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
 </div>
-<button type="button" class="icon-btn" data-theme-toggle aria-label="Alternar tema claro e escuro"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-<button type="button" class="icon-btn icon-btn--square menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button type="button" class="icon-btn" data-theme-toggle aria-label="Alternar tema claro e escuro" data-en-aria-label="Toggle light and dark theme"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+<button type="button" class="icon-btn icon-btn--square menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu" data-en-aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
 <div class="mobile-menu" id="mobile-menu">
-<nav aria-label="Principal (celular)">
+<nav aria-label="Principal (celular)" data-en-aria-label="Main (mobile)">
 <a href="#home" data-spy="home" aria-current="location">Home</a>
-<a href="#sobre" data-spy="sobre">Sobre</a>
+<a href="#sobre" data-spy="sobre"><span data-i18n="pt">Sobre</span><span data-i18n="en">About</span></a>
 <a href="#stack" data-spy="stack">Stack</a>
-<a href="#trajetoria" data-spy="trajetoria">Trajetória</a>
-<a href="#portfolio" data-spy="portfolio">Portfólio</a>
-<a href="#contato" data-spy="contato">Contato</a>
+<a href="#trajetoria" data-spy="trajetoria"><span data-i18n="pt">Trajetória</span><span data-i18n="en">Journey</span></a>
+<a href="#portfolio" data-spy="portfolio"><span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></a>
+<a href="#contato" data-spy="contato"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
 </nav>
-<div class="lang-toggle" role="group" aria-label="Idioma">
-<button type="button" data-lang="pt" aria-pressed="true">PT</button>
-<button type="button" data-lang="en" aria-pressed="false">EN</button>
+<div class="lang-toggle" role="group" aria-label="Idioma" data-en-aria-label="Language">
+<button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" title="Português">PT</button>
+<button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
 </div>
 </div>
 </header>
 
-<main>
+<main id="conteudo">
 
 <section id="home">
 <div class="container hero__inner">
@@ -59,26 +72,26 @@
 <img class="deco only-dark hero__rotor" src="assets/illustrations/rotor-dark.svg" alt="" aria-hidden="true">
 <svg class="deco hero__axes" aria-hidden="true" focusable="false" viewBox="0 0 96 84" stroke="currentColor" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M44 48V10M44 48L78.6 68M44 48L9.4 68"/><path d="M40 16L44 9L48 16M71 66L79 68.5L75 61M17 66L9 68.5L13 61"/><circle cx="44" cy="48" r="3" fill="var(--accent)" stroke="none" opacity="0.55"/><text x="50" y="14" font-family="Inter,sans-serif" font-size="11" fill="currentColor" stroke="none">Y</text><text x="82" y="74" font-family="Inter,sans-serif" font-size="11" fill="currentColor" stroke="none">X</text><text x="0" y="80" font-family="Inter,sans-serif" font-size="11" fill="currentColor" stroke="none">Z</text></svg>
 <div class="hero__text">
-<p class="hero__eyebrow">Olá, eu sou Alan Lee</p>
-<h1 class="display">Desenvolvo software, do backend ao 3D em tempo real.</h1>
-<p class="lead">Projeto e construo sistemas de ponta a ponta. Hoje, meu foco são gêmeos digitais que transformam dados de sensores em visualizações 3D.</p>
+<p class="hero__eyebrow"><span data-i18n="pt">Olá, eu sou Alan Lee</span><span data-i18n="en">Hi, I'm Alan Lee</span></p>
+<h1 class="display"><span data-i18n="pt">Desenvolvo software, do backend ao 3D em tempo real.</span><span data-i18n="en">I build software, from the backend to real-time 3D.</span></h1>
+<p class="lead"><span data-i18n="pt">Projeto e construo sistemas de ponta a ponta. Hoje, meu foco são gêmeos digitais que transformam dados de sensores em visualizações 3D.</span><span data-i18n="en">I design and build systems end to end. Today my focus is digital twins that turn sensor data into 3D visualizations.</span></p>
 <div class="hero__ctas">
-<a href="#portfolio" class="btn btn--primary">Ver portfólio</a>
-<a href="#contato" class="btn">Contato</a>
+<a href="#portfolio" class="btn btn--primary"><span data-i18n="pt">Ver portfólio</span><span data-i18n="en">View portfolio</span></a>
+<a href="#contato" class="btn"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
 </div>
 </div>
 <div class="hero__photo">
-<div class="media "><img src="assets/img/home/foto.jpg" alt="Foto de Alan Lee com montanhas e um lago ao fundo" loading="lazy"></div>
+<div class="media "><img src="assets/img/home/foto.jpg" alt="Foto de Alan Lee com montanhas e um lago ao fundo" data-en-alt="Photo of Alan Lee with mountains and a lake in the background"></div>
 </div>
 </div>
 </section>
 
 <section id="sobre" class="section">
 <div class="container section__inner about">
-<div class="about__title"><h2 class="section-title">Sobre</h2></div>
+<div class="about__title"><h2 class="section-title"><span data-i18n="pt">Sobre</span><span data-i18n="en">About</span></h2></div>
 <div class="about__body">
-<p>Desenvolvo sistemas que levam dados de campo até uma réplica digital viva. No back-end, crio serviços em C# e .NET com APIs REST, mensageria (Kafka e RabbitMQ), cache em Redis e dados em PostgreSQL.</p>
-<p>No front, uso Unity para transformar esses dados em visualizações 3D e painéis que mostram o estado real do sistema.</p>
+<p><span data-i18n="pt">Desenvolvo sistemas que levam dados de campo até uma réplica digital viva. No back-end, crio serviços em C# e .NET com APIs REST, mensageria (Kafka e RabbitMQ), cache em Redis e dados em PostgreSQL.</span><span data-i18n="en">I build systems that carry field data all the way to a living digital replica. On the back end, I create C# and .NET services with REST APIs, messaging (Kafka and RabbitMQ), Redis caching and PostgreSQL data.</span></p>
+<p><span data-i18n="pt">No front, uso Unity para transformar esses dados em visualizações 3D e painéis que mostram o estado real do sistema.</span><span data-i18n="en">On the front end, I use Unity to turn that data into 3D visualizations and dashboards that show the real state of the system.</span></p>
 </div>
 </div>
 </section>
@@ -88,7 +101,7 @@
 <svg class="deco stack__deco" aria-hidden="true" focusable="false" viewBox="0 0 420 560" stroke="currentColor" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="150" cy="40" r="5"/><circle cx="150" cy="40" r="2" fill="var(--accent)" stroke="none" opacity="0.55"/><circle cx="210" cy="40" r="5"/><circle cx="210" cy="40" r="2" fill="var(--accent)" stroke="none" opacity="0.55"/><circle cx="270" cy="40" r="5"/><circle cx="270" cy="40" r="2" fill="var(--accent)" stroke="none" opacity="0.55"/><path d="M150 46V96H270V46M210 46V120"/><path d="M205 114L210 120L215 114"/><rect x="170" y="120" width="80" height="40" rx="8"/><path d="M186 140H234" opacity="0.7"/><path d="M210 160V200"/><path d="M205 194L210 200L215 194"/><rect x="150" y="200" width="120" height="64" rx="8"/><path d="M164 218H256M164 232H256M164 246H236" opacity="0.7"/><path d="M210 264V290M120 290H300M120 290V330M210 290V330M300 290V330"/><path d="M115 324L120 330L125 324"/><path d="M205 324L210 330L215 324"/><path d="M295 324L300 330L305 324"/><ellipse cx="120" cy="340" rx="26" ry="8"/><path d="M94 340V382M146 340V382"/><path d="M94 382A26 8 0 0 0 146 382"/><path d="M94 361A26 8 0 0 0 146 361" opacity="0.6"/><rect x="184" y="332" width="52" height="50" rx="6" stroke-dasharray="4 4"/><path d="M196 350H224M196 364H214" opacity="0.7"/><path d="M300 332L322.5 345V371L300 384L277.5 371V345ZM300 358L277.5 345M300 358L322.5 345M300 358V384"/><path d="M120 382V430M210 382V430M300 384V430M120 430H300M210 430V470"/><path d="M205 464L210 470L215 464"/><rect x="150" y="470" width="120" height="66" rx="6"/><path d="M164 520H256"/><path d="M174 520V500M192 520V488M210 520V506M228 520V494M246 520V510" opacity="0.8"/><path d="M270 232H420M170 140H70" stroke-dasharray="4 6" opacity="0.8"/><circle cx="70" cy="140" r="3" fill="var(--accent)" stroke="none" opacity="0.55"/><circle cx="420" cy="232" r="3" fill="var(--accent)" stroke="none" opacity="0.55"/><circle cx="210" cy="96" r="3" fill="var(--accent)" stroke="none" opacity="0.55"/><circle cx="210" cy="290" r="3" fill="var(--accent)" stroke="none" opacity="0.55"/><circle cx="210" cy="430" r="3" fill="var(--accent)" stroke="none" opacity="0.55"/></svg>
 <div class="section-head">
 <h2 class="section-title">Stack</h2>
-<p class="muted">Tecnologias e ferramentas que uso, agrupadas por categoria.</p>
+<p class="muted"><span data-i18n="pt">Tecnologias e ferramentas que uso, agrupadas por categoria.</span><span data-i18n="en">Technologies and tools I use, grouped by category.</span></p>
 </div>
 <div class="stack-row">
 <h3>Back-end</h3>
@@ -100,7 +113,7 @@
 </ul>
 </div>
 <div class="stack-row">
-<h3>Mensageria e dados</h3>
+<h3><span data-i18n="pt">Mensageria e dados</span><span data-i18n="en">Messaging and data</span></h3>
 <ul>
 <li class="tile"><div class="tile__icon"><img src="assets/icons/kafka.svg" alt="" loading="lazy"></div><span>Kafka</span></li>
 <li class="tile"><div class="tile__icon"><img src="assets/icons/rabbitmq.svg" alt="" loading="lazy"></div><span>RabbitMQ</span></li>
@@ -109,7 +122,7 @@
 </ul>
 </div>
 <div class="stack-row">
-<h3>3D e ferramentas</h3>
+<h3><span data-i18n="pt">3D e ferramentas</span><span data-i18n="en">3D and tools</span></h3>
 <ul>
 <li class="tile"><div class="tile__icon"><img src="assets/icons/unity.svg" alt="" loading="lazy"></div><span>Unity</span></li>
 <li class="tile"><div class="tile__icon"><img src="assets/icons/webgl.svg" alt="" loading="lazy"></div><span>WebGL</span></li>
@@ -121,99 +134,100 @@
 </section>
 
 <section id="trajetoria" class="section">
-<div class="container section__inner" style="display:flex;flex-direction:column;gap:48px">
+<div class="container section__inner section__inner--stack">
 <div class="timeline-head">
 <div class="section-head">
-<h2 class="section-title">Trajetória</h2>
-<p class="muted">Experiência e formação, da mais recente à mais antiga.</p>
+<h2 class="section-title"><span data-i18n="pt">Trajetória</span><span data-i18n="en">Journey</span></h2>
+<p class="muted"><span data-i18n="pt">Experiência e formação, da mais recente à mais antiga.</span><span data-i18n="en">Experience and education, most recent first.</span></p>
 </div>
-<a href="#trajetoria" class="btn">Baixar CV (PDF)</a>
+<a href="assets/cv/alan-lee-cv-pt.pdf" class="btn" data-i18n="pt" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg> Baixar CV (PDF)</a>
+<a href="assets/cv/alan-lee-cv-en.pdf" class="btn" data-i18n="en" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg> Download resume (PDF)</a>
 </div>
 <ol class="timeline">
 <li>
 <span class="timeline__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></span>
-<p class="small muted">mar. 2022 — atual · Foz do Iguaçu, PR · Híbrido</p>
-<h3>Analista de Tecnologia da Informação · Itaipu Parquetec</h3>
+<p class="small muted"><span data-i18n="pt">mar. 2022 — atual · Foz do Iguaçu, PR · Híbrido</span><span data-i18n="en">Mar 2022 — present · Foz do Iguaçu, Brazil · Hybrid</span></p>
+<h3><span data-i18n="pt">Analista de Tecnologia da Informação · Itaipu Parquetec</span><span data-i18n="en">Information Technology Analyst · Itaipu Parquetec</span></h3>
 </li>
 <li>
 <span class="timeline__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>
-<p class="small muted">jan. 2023 — out. 2023</p>
-<h3>MBA em Arquitetura de Software e Soluções · Instituto de Gestão e Tecnologia da Informação</h3>
+<p class="small muted"><span data-i18n="pt">jan. 2023 — out. 2023</span><span data-i18n="en">Jan 2023 — Oct 2023</span></p>
+<h3><span data-i18n="pt">MBA em Arquitetura de Software e Soluções · Instituto de Gestão e Tecnologia da Informação</span><span data-i18n="en">MBA in Software Architecture and Solutions · Instituto de Gestão e Tecnologia da Informação</span></h3>
 </li>
 <li>
 <span class="timeline__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></span>
-<p class="small muted">jun. 2019 — mai. 2021</p>
-<h3>Estagiário · Tribunal Regional Eleitoral de Santa Catarina</h3>
+<p class="small muted"><span data-i18n="pt">jun. 2019 — mai. 2021</span><span data-i18n="en">Jun 2019 — May 2021</span></p>
+<h3><span data-i18n="pt">Estagiário · Tribunal Regional Eleitoral de Santa Catarina</span><span data-i18n="en">Intern · Regional Electoral Court of Santa Catarina</span></h3>
 </li>
 <li>
 <span class="timeline__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>
-<p class="small muted">jan. 2017 — ago. 2021</p>
-<h3>Bacharelado em Sistemas de Informação · Instituto Federal do Paraná - Campus Palmas</h3>
+<p class="small muted"><span data-i18n="pt">jan. 2017 — ago. 2021</span><span data-i18n="en">Jan 2017 — Aug 2021</span></p>
+<h3><span data-i18n="pt">Bacharelado em Sistemas de Informação · Instituto Federal do Paraná - Campus Palmas</span><span data-i18n="en">Bachelor's in Information Systems · Federal Institute of Paraná - Palmas Campus</span></h3>
 </li>
 </ol>
 </div>
 </section>
 
 <section id="portfolio" class="section">
-<div class="container section__inner" style="display:flex;flex-direction:column;gap:48px">
+<div class="container section__inner section__inner--stack">
 <div class="section-head">
-<h2 class="section-title">Portfólio</h2>
-<p class="muted">Escolha uma categoria para abrir os itens.</p>
+<h2 class="section-title"><span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></h2>
+<p class="muted"><span data-i18n="pt">Escolha uma categoria para abrir os itens.</span><span data-i18n="en">Pick a category to see its items.</span></p>
 </div>
 <div class="cards">
 <article class="cat-card">
 <div class="cat-card__top">
-<span class="small muted">5 itens</span>
+<span class="small muted"><span data-i18n="pt">5 itens</span><span data-i18n="en">5 items</span></span>
 <div class="cat-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></div>
 </div>
-<h3 class="card-title">Projetos Profissionais</h3>
-<p class="body-sm muted">Descrição e vídeo de cada projeto.</p>
-<a href="profissionais.html" class="btn btn--sm">Ver itens<span class="visually-hidden"> — Projetos Profissionais</span></a>
+<h3 class="card-title"><span data-i18n="pt">Projetos Profissionais</span><span data-i18n="en">Professional Projects</span></h3>
+<p class="body-sm muted"><span data-i18n="pt">Imagem e descrição de cada projeto.</span><span data-i18n="en">Image and description of each project.</span></p>
+<a href="profissionais.html" class="btn btn--sm"><span data-i18n="pt">Ver itens</span><span data-i18n="en">View items</span><span class="visually-hidden"> — <span data-i18n="pt">Projetos Profissionais</span><span data-i18n="en">Professional Projects</span></span></a>
 </article>
 <article class="cat-card">
 <div class="cat-card__top">
-<span class="small muted">[N] itens</span>
+<span class="small muted"><span data-i18n="pt">Em construção</span><span data-i18n="en">Under construction</span></span>
 <div class="cat-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></div>
 </div>
-<h3 class="card-title">Projetos Pessoais</h3>
-<p class="body-sm muted">Descrição, vídeo e link do GitHub.</p>
-<a href="pessoais.html" class="btn btn--sm">Ver itens<span class="visually-hidden"> — Projetos Pessoais</span></a>
+<h3 class="card-title"><span data-i18n="pt">Projetos Pessoais</span><span data-i18n="en">Personal Projects</span></h3>
+<p class="body-sm muted"><span data-i18n="pt">Projetos próprios, com descrição e link do GitHub.</span><span data-i18n="en">Side projects, with description and GitHub link.</span></p>
+<a href="pessoais.html" class="btn btn--sm"><span data-i18n="pt">Ver itens</span><span data-i18n="en">View items</span><span class="visually-hidden"> — <span data-i18n="pt">Projetos Pessoais</span><span data-i18n="en">Personal Projects</span></span></a>
 </article>
 <article class="cat-card">
 <div class="cat-card__top">
-<span class="small muted">6 itens</span>
+<span class="small muted"><span data-i18n="pt">6 itens</span><span data-i18n="en">6 items</span></span>
 <div class="cat-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
 </div>
-<h3 class="card-title">Artigos</h3>
-<p class="body-sm muted">Textos publicados, com arquivo para abrir ou baixar.</p>
-<a href="artigos.html" class="btn btn--sm">Ver itens<span class="visually-hidden"> — Artigos</span></a>
+<h3 class="card-title"><span data-i18n="pt">Artigos</span><span data-i18n="en">Papers</span></h3>
+<p class="body-sm muted"><span data-i18n="pt">Textos publicados, com PDF para abrir ou baixar.</span><span data-i18n="en">Published papers, with a PDF to open or download.</span></p>
+<a href="artigos.html" class="btn btn--sm"><span data-i18n="pt">Ver itens</span><span data-i18n="en">View items</span><span class="visually-hidden"> — <span data-i18n="pt">Artigos</span><span data-i18n="en">Papers</span></span></a>
 </article>
 <article class="cat-card">
 <div class="cat-card__top">
-<span class="small muted">6 itens</span>
+<span class="small muted"><span data-i18n="pt">6 itens</span><span data-i18n="en">6 items</span></span>
 <div class="cat-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg></div>
 </div>
-<h3 class="card-title">Palestras</h3>
-<p class="body-sm muted">Vídeos do YouTube com título e descrição.</p>
-<a href="palestras.html" class="btn btn--sm">Ver itens<span class="visually-hidden"> — Palestras</span></a>
+<h3 class="card-title"><span data-i18n="pt">Palestras</span><span data-i18n="en">Talks</span></h3>
+<p class="body-sm muted"><span data-i18n="pt">Fotos, título e descrição de cada palestra.</span><span data-i18n="en">Photos, title and description of each talk.</span></p>
+<a href="palestras.html" class="btn btn--sm"><span data-i18n="pt">Ver itens</span><span data-i18n="en">View items</span><span class="visually-hidden"> — <span data-i18n="pt">Palestras</span><span data-i18n="en">Talks</span></span></a>
 </article>
 <article class="cat-card">
 <div class="cat-card__top">
-<span class="small muted">5 itens</span>
+<span class="small muted"><span data-i18n="pt">5 itens</span><span data-i18n="en">5 items</span></span>
 <div class="cat-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div>
 </div>
-<h3 class="card-title">Certificações</h3>
-<p class="body-sm muted">Emissor, ano e link de verificação.</p>
-<a href="certificacoes.html" class="btn btn--sm">Ver itens<span class="visually-hidden"> — Certificações</span></a>
+<h3 class="card-title"><span data-i18n="pt">Certificações</span><span data-i18n="en">Certifications</span></h3>
+<p class="body-sm muted"><span data-i18n="pt">Emissor, data e credencial de cada certificado.</span><span data-i18n="en">Issuer, date and credential of each certificate.</span></p>
+<a href="certificacoes.html" class="btn btn--sm"><span data-i18n="pt">Ver itens</span><span data-i18n="en">View items</span><span class="visually-hidden"> — <span data-i18n="pt">Certificações</span><span data-i18n="en">Certifications</span></span></a>
 </article>
 <article class="cat-card">
 <div class="cat-card__top">
-<span class="small muted">Atualizado em [data]</span>
+<span class="small muted"><span data-i18n="pt">Em breve</span><span data-i18n="en">Coming soon</span></span>
 <div class="cat-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg></div>
 </div>
-<h3 class="card-title">Agora</h3>
-<p class="body-sm muted">O que estou construindo e estudando.</p>
-<a href="#portfolio" class="btn btn--sm">Ver itens<span class="visually-hidden"> — Agora</span></a>
+<h3 class="card-title"><span data-i18n="pt">Agora</span><span data-i18n="en">Now</span></h3>
+<p class="body-sm muted"><span data-i18n="pt">O que estou construindo e estudando.</span><span data-i18n="en">What I'm building and studying.</span></p>
+<span class="pill pill--accent cat-card__soon"><span data-i18n="pt">Em breve</span><span data-i18n="en">Coming soon</span></span>
 </article>
 </div>
 </div>
@@ -223,15 +237,14 @@
 <svg class="skyline" aria-hidden="true" focusable="false" viewBox="0 0 1440 110" preserveAspectRatio="xMidYMax meet" stroke="currentColor" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 108H1440"/><path d="M340 56H1010M340 62H1010M340 56L300 108M340 84H1000" stroke-dasharray="4 6" opacity="0.7"/><path d="M346 62V108" opacity="0.8"/><path d="M370 62V108" opacity="0.8"/><path d="M394 62V108" opacity="0.8"/><path d="M418 62V108" opacity="0.8"/><path d="M442 62V108" opacity="0.8"/><path d="M466 62V108" opacity="0.8"/><path d="M490 62V108" opacity="0.8"/><path d="M514 62V108" opacity="0.8"/><path d="M538 62V108" opacity="0.8"/><path d="M562 62V108" opacity="0.8"/><path d="M586 62V108" opacity="0.8"/><path d="M610 62V108" opacity="0.8"/><path d="M634 62V108" opacity="0.8"/><path d="M658 62V108" opacity="0.8"/><path d="M682 62V108" opacity="0.8"/><path d="M706 62V108" opacity="0.8"/><path d="M730 62V108" opacity="0.8"/><path d="M754 62V108" opacity="0.8"/><path d="M778 62V108" opacity="0.8"/><path d="M802 62V108" opacity="0.8"/><path d="M826 62V108" opacity="0.8"/><path d="M850 62V108" opacity="0.8"/><path d="M874 62V108" opacity="0.8"/><path d="M898 62V108" opacity="0.8"/><path d="M922 62V108" opacity="0.8"/><path d="M946 62V108" opacity="0.8"/><path d="M970 62V108" opacity="0.8"/><path d="M994 62V108" opacity="0.8"/><path d="M1010 56H1272M1010 62H1272M1010 56V108"/><rect x="1026" y="62" width="30" height="14" rx="2"/><rect x="1066" y="62" width="30" height="14" rx="2"/><rect x="1106" y="62" width="30" height="14" rx="2"/><rect x="1146" y="62" width="30" height="14" rx="2"/><rect x="1186" y="62" width="30" height="14" rx="2"/><rect x="1226" y="62" width="30" height="14" rx="2"/><path d="M1010 76C1100 82 1200 98 1290 108"/><path d="M1040 80C1062 90 1084 100 1106 108" stroke-dasharray="3 6" opacity="0.7"/><path d="M1080 80C1102 90 1124 100 1146 108" stroke-dasharray="3 6" opacity="0.7"/><path d="M1120 80C1142 90 1164 100 1186 108" stroke-dasharray="3 6" opacity="0.7"/><path d="M1160 80C1182 90 1204 100 1226 108" stroke-dasharray="3 6" opacity="0.7"/><path d="M1200 80C1222 90 1244 100 1266 108" stroke-dasharray="3 6" opacity="0.7"/><path d="M122 108L140 30L158 108"/><path d="M118 44H162 M124 58H156"/><path d="M134.9 52H145.1"/><path d="M131.7 66H148.3"/><path d="M128.5 80H151.5"/><path d="M125 95H155"/><path d="M140 30L145.1 52M140 30L134.9 52" opacity="0.7"/><path d="M134.9 52L148.3 66M145.1 52L131.7 66" opacity="0.7"/><path d="M131.7 66L151.5 80M148.3 66L128.5 80" opacity="0.7"/><path d="M128.5 80L155 95M151.5 80L125 95" opacity="0.7"/><path d="M1322 108L1340 30L1358 108"/><path d="M1318 44H1362 M1324 58H1356"/><path d="M1334.9 52H1345.1"/><path d="M1331.7 66H1348.3"/><path d="M1328.5 80H1351.5"/><path d="M1325 95H1355"/><path d="M1340 30L1345.1 52M1340 30L1334.9 52" opacity="0.7"/><path d="M1334.9 52L1348.3 66M1345.1 52L1331.7 66" opacity="0.7"/><path d="M1331.7 66L1351.5 80M1348.3 66L1328.5 80" opacity="0.7"/><path d="M1328.5 80L1355 95M1351.5 80L1325 95" opacity="0.7"/><path d="M118 44C80 50 40 54 0 52M122 58C80 64 40 68 0 66"/><path d="M1362 44C1400 50 1420 54 1440 52M1358 58C1400 64 1420 68 1440 66"/></svg>
 <div class="container section__inner contact">
 <div class="contact__intro">
-<h2 class="section-title">Contato</h2>
-<p class="muted">Vamos conversar sobre Digital Twins? Escreva ou me encontre nas redes.</p>
+<h2 class="section-title"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></h2>
+<p class="muted"><span data-i18n="pt">Vamos conversar sobre Digital Twins? Escreva ou me encontre nas redes.</span><span data-i18n="en">Let's talk about digital twins. Send me an email or find me online.</span></p>
 </div>
 <div class="contact__links">
 <a href="mailto:alandeoliveiralee@gmail.com" class="contact__email">alandeoliveiralee@gmail.com</a>
 <div class="socials">
-<a href="https://www.linkedin.com/in/alan-lee0/">LinkedIn</a>
-<a href="https://github.com/AlanLee1">GitHub</a>
-<a href="#contato">YouTube</a>
+<a href="https://www.linkedin.com/in/alan-lee0/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/AlanLee1" target="_blank" rel="noopener">GitHub</a>
 </div>
 </div>
 </div>
@@ -242,7 +255,7 @@
 <footer class="site-footer">
 <div class="container">
 <span>© 2026 Alan de Oliveira Lee</span>
-<a href="#home">Voltar ao topo</a>
+<a href="#home"><span data-i18n="pt">Voltar ao topo</span><span data-i18n="en">Back to top</span></a>
 </div>
 </footer>
 </div>

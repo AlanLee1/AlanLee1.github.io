@@ -1,10 +1,22 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR" data-theme="light" data-lang="pt" data-title-pt="Artigos — Alan Lee" data-title-en="Papers — Alan Lee" data-desc-en="Papers by Alan de Oliveira Lee on digital twins, virtual reality and 3D interfaces, with PDFs.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Artigos — Alan Lee</title>
-<meta name="description" content="Alan de Oliveira Lee — desenvolvedor de software, do backend ao 3D em tempo real.">
+<meta name="description" content="Artigos publicados por Alan de Oliveira Lee sobre gêmeos digitais, realidade virtual e interfaces 3D, com PDF.">
+<meta name="author" content="Alan de Oliveira Lee">
+<link rel="canonical" href="https://alanlee1.github.io/artigos.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Artigos — Alan Lee">
+<meta property="og:description" content="Artigos publicados por Alan de Oliveira Lee sobre gêmeos digitais, realidade virtual e interfaces 3D, com PDF.">
+<meta property="og:url" content="https://alanlee1.github.io/artigos.html">
+<meta property="og:image" content="https://alanlee1.github.io/assets/img/home/foto.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f0f0e8">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <script src="js/theme-init.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,51 +27,52 @@
 <div class="page" id="topo">
 <svg class="page-bg" aria-hidden="true" focusable="false"><defs><pattern id="bgIso" width="60" height="34.64" patternUnits="userSpaceOnUse"><path d="M0 0L60 34.64M0 34.64L60 0" stroke="currentColor" fill="none" stroke-width="1"/></pattern><linearGradient id="bgFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="0.13" stop-color="#fff"/><stop offset="0.24" stop-color="#262626"/><stop offset="0.76" stop-color="#262626"/><stop offset="0.87" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="bgMask"><rect width="100%" height="100%" fill="url(#bgFade)"/></mask></defs><rect width="100%" height="100%" fill="url(#bgIso)" mask="url(#bgMask)" opacity="0.4"/></svg>
 
+<a class="skip-link" href="#conteudo"><span data-i18n="pt">Pular para o conteúdo</span><span data-i18n="en">Skip to content</span></a>
 <header class="site-header">
 <div class="container site-header__inner">
 <a href="index.html" class="brand">Alan Lee</a>
-<nav class="main-nav" aria-label="Principal">
+<nav class="main-nav" aria-label="Principal" data-en-aria-label="Main">
 <a href="index.html">Home</a>
-<a href="index.html#sobre">Sobre</a>
+<a href="index.html#sobre"><span data-i18n="pt">Sobre</span><span data-i18n="en">About</span></a>
 <a href="index.html#stack">Stack</a>
-<a href="index.html#trajetoria">Trajetória</a>
-<a href="index.html#portfolio" aria-current="page">Portfólio</a>
-<a href="index.html#contato">Contato</a>
+<a href="index.html#trajetoria"><span data-i18n="pt">Trajetória</span><span data-i18n="en">Journey</span></a>
+<a href="index.html#portfolio" aria-current="page"><span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></a>
+<a href="index.html#contato"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
 </nav>
 <div class="header-tools">
-<div class="lang-toggle" role="group" aria-label="Idioma">
-<button type="button" data-lang="pt" aria-pressed="true">PT</button>
-<button type="button" data-lang="en" aria-pressed="false">EN</button>
+<div class="lang-toggle" role="group" aria-label="Idioma" data-en-aria-label="Language">
+<button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" title="Português">PT</button>
+<button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
 </div>
-<button type="button" class="icon-btn" data-theme-toggle aria-label="Alternar tema claro e escuro"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-<button type="button" class="icon-btn icon-btn--square menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button type="button" class="icon-btn" data-theme-toggle aria-label="Alternar tema claro e escuro" data-en-aria-label="Toggle light and dark theme"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+<button type="button" class="icon-btn icon-btn--square menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu" data-en-aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
 <div class="mobile-menu" id="mobile-menu">
-<nav aria-label="Principal (celular)">
+<nav aria-label="Principal (celular)" data-en-aria-label="Main (mobile)">
 <a href="index.html">Home</a>
-<a href="index.html#sobre">Sobre</a>
+<a href="index.html#sobre"><span data-i18n="pt">Sobre</span><span data-i18n="en">About</span></a>
 <a href="index.html#stack">Stack</a>
-<a href="index.html#trajetoria">Trajetória</a>
-<a href="index.html#portfolio" aria-current="page">Portfólio</a>
-<a href="index.html#contato">Contato</a>
+<a href="index.html#trajetoria"><span data-i18n="pt">Trajetória</span><span data-i18n="en">Journey</span></a>
+<a href="index.html#portfolio" aria-current="page"><span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></a>
+<a href="index.html#contato"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
 </nav>
-<div class="lang-toggle" role="group" aria-label="Idioma">
-<button type="button" data-lang="pt" aria-pressed="true">PT</button>
-<button type="button" data-lang="en" aria-pressed="false">EN</button>
+<div class="lang-toggle" role="group" aria-label="Idioma" data-en-aria-label="Language">
+<button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" title="Português">PT</button>
+<button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
 </div>
 </div>
 </header>
 
-<main id="artigos">
+<main id="conteudo">
 <section class="page-hero">
 <div class="container page-hero__inner">
 <img class="deco only-light page-hero__deco--artigos" src="assets/illustrations/artigos-light.svg" alt="" aria-hidden="true">
 <img class="deco only-dark page-hero__deco--artigos" src="assets/illustrations/artigos-dark.svg" alt="" aria-hidden="true">
-<a href="index.html#portfolio" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> Portfólio</a>
-<h1 class="display">Artigos</h1>
-<p class="lead">Trabalhos publicados como autor ou coautor, com o PDF de cada um.</p>
-<p class="small muted">6 publicações</p>
+<a href="index.html#portfolio" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> <span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></a>
+<h1 class="display"><span data-i18n="pt">Artigos</span><span data-i18n="en">Papers</span></h1>
+<p class="lead"><span data-i18n="pt">Trabalhos publicados como autor ou coautor, com o PDF de cada um.</span><span data-i18n="en">Work published as author or co-author, each with its PDF.</span></p>
+<p class="small muted"><span data-i18n="pt">6 publicações</span><span data-i18n="en">6 publications</span></p>
 </div>
 </section>
 <section class="has-skyline">
@@ -67,100 +80,100 @@
 <div class="container list">
 <article class="item-card">
 <div class="article-meta">
-<span class="pill pill--accent">Congresso</span>
-<span>set. 2025</span>
-<span>Inglês</span>
+<span class="pill pill--accent"><span data-i18n="pt">Congresso</span><span data-i18n="en">Conference</span></span>
+<span><span data-i18n="pt">set. 2025</span><span data-i18n="en">Sep 2025</span></span>
+<span><span data-i18n="pt">Inglês</span><span data-i18n="en">English</span></span>
 </div>
 <div class="item-card__body">
 <h2 class="card-title">500 kV SF<sub>6</sub>-Insulated Circuit Breaker Maintenance Simulator</h2>
 <p class="authors">Gustavo C. Domingues, Leticia Z. de Oliveira, Thaynara N. de Jesus, Jose Lucas H. Macedo, Fabiana F. F. Peres, Claudio R. M. Mauricio, Adriano Peretti, <strong>Alan de Oliveira Lee</strong></p>
-<p class="venue">Anais do SVR Estendido 2025 · Workshop de Experiências de XR, 27º Simpósio de Realidade Virtual e Aumentada, Salvador, BA · SBC, p. 47–52</p>
-<p class="body-sm">Simulador em realidade virtual para treinar a manutenção de disjuntores de 500 kV isolados a SF<sub>6</sub>: guia o usuário pela desmontagem, limpeza, troca de componentes e remontagem, sem os riscos do treinamento convencional.</p>
+<p class="venue"><span data-i18n="pt">Anais do SVR Estendido 2025 · Workshop de Experiências de XR, 27º Simpósio de Realidade Virtual e Aumentada, Salvador, BA · SBC, p. 47–52</span><span data-i18n="en">SVR Estendido 2025 Proceedings · XR Experiences Workshop, 27th Symposium on Virtual and Augmented Reality, Salvador, Brazil · SBC, pp. 47–52</span></p>
+<p class="body-sm"><span data-i18n="pt">Simulador em realidade virtual para treinar a manutenção de disjuntores de 500 kV isolados a SF<sub>6</sub>: guia o usuário pela desmontagem, limpeza, troca de componentes e remontagem, sem os riscos do treinamento convencional.</span><span data-i18n="en">Virtual reality simulator for training the maintenance of 500 kV SF<sub>6</sub>-insulated circuit breakers: it guides the user through disassembly, cleaning, part replacement and reassembly, without the risks of conventional training.</span></p>
 <div class="actions">
-<a href="#artigos" class="btn btn--sm btn--primary">Abrir PDF</a>
-<a href="https://doi.org/10.5753/svr_estendido.2025.15770" class="btn btn--sm">Ver DOI</a>
+<a href="assets/artigos/2025-svr-simulador-disjuntor-500kv.pdf" class="btn btn--sm btn--primary" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> <span data-i18n="pt">Abrir PDF</span><span data-i18n="en">Open PDF</span></a>
+<a href="https://doi.org/10.5753/svr_estendido.2025.15770" class="btn btn--sm" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> <span data-i18n="pt">Ver DOI</span><span data-i18n="en">View DOI</span></a>
 </div>
 </div>
 </article>
 <article class="item-card">
 <div class="article-meta">
-<span class="pill pill--accent">Congresso</span>
-<span>jun. 2025</span>
-<span>Inglês</span>
+<span class="pill pill--accent"><span data-i18n="pt">Congresso</span><span data-i18n="en">Conference</span></span>
+<span><span data-i18n="pt">jun. 2025</span><span data-i18n="en">Jun 2025</span></span>
+<span><span data-i18n="pt">Inglês</span><span data-i18n="en">English</span></span>
 </div>
 <div class="item-card__body">
 <h2 class="card-title">Integrating Extended Reality into Educational Contexts: Insights from a Postgraduate VR Course at UNIOESTE</h2>
 <p class="authors">Claudio Roberto M. Maurício, Fabiana Peres, João Marcelo Teixeira, Wallesa D. M. Q. dos Santos, Adriano Peretti, Andréia Aparecida Brecher, Lucas Rodrigues M. dos Santos, <strong>Alan de Oliveira Lee</strong>, Lucia Renata da Silva Butzen</p>
-<p class="venue">Anais do ACM IMXw 2025 · Workshops da 25ª Conferência Internacional ACM IMX, Niterói, RJ · SBC, p. 133–135</p>
-<p class="body-sm">Resultados de uma disciplina de pós-graduação em realidade virtual na UNIOESTE (2024): três grupos criaram soluções de realidade estendida para Geografia, dinossauros e Matemática, e o artigo discute desafios e caminhos futuros.</p>
+<p class="venue"><span data-i18n="pt">Anais do ACM IMXw 2025 · Workshops da 25ª Conferência Internacional ACM IMX, Niterói, RJ · SBC, p. 133–135</span><span data-i18n="en">ACM IMXw 2025 Proceedings · Workshops of the 25th ACM IMX International Conference, Niterói, Brazil · SBC, pp. 133–135</span></p>
+<p class="body-sm"><span data-i18n="pt">Resultados de uma disciplina de pós-graduação em realidade virtual na UNIOESTE (2024): três grupos criaram soluções de realidade estendida para Geografia, dinossauros e Matemática, e o artigo discute desafios e caminhos futuros.</span><span data-i18n="en">Results from a postgraduate virtual reality course at UNIOESTE (2024): three groups built extended reality solutions for Geography, dinosaurs and Mathematics, and the paper discusses challenges and future directions.</span></p>
 <div class="actions">
-<a href="#artigos" class="btn btn--sm btn--primary">Abrir PDF</a>
-<a href="https://doi.org/10.5753/imxw.2025.2982" class="btn btn--sm">Ver DOI</a>
+<a href="assets/artigos/2025-imxw-extended-reality-unioeste.pdf" class="btn btn--sm btn--primary" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> <span data-i18n="pt">Abrir PDF</span><span data-i18n="en">Open PDF</span></a>
+<a href="https://doi.org/10.5753/imxw.2025.2982" class="btn btn--sm" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> <span data-i18n="pt">Ver DOI</span><span data-i18n="en">View DOI</span></a>
 </div>
 </div>
 </article>
 <article class="item-card">
 <div class="article-meta">
-<span class="pill pill--accent">Periódico</span>
-<span>jun. 2025</span>
-<span>Português</span>
+<span class="pill pill--accent"><span data-i18n="pt">Periódico</span><span data-i18n="en">Journal</span></span>
+<span><span data-i18n="pt">jun. 2025</span><span data-i18n="en">Jun 2025</span></span>
+<span><span data-i18n="pt">Português</span><span data-i18n="en">Portuguese</span></span>
 </div>
 <div class="item-card__body">
 <h2 class="card-title">Uma expedição virtual às Cataratas do Iguaçu com alunos do Ensino Fundamental I: integrando a tecnologia às práticas pedagógicas</h2>
 <p class="authors">Lucia Renata da Silva Butzen, Fabrício Baron Mussi, <strong>Alan de Oliveira Lee</strong></p>
-<p class="venue">Revista Inovação, Projetos e Tecnologias (IPTEC), v. 13, n. 1, p. 1–20, e27746</p>
-<p class="body-sm">Relato de experiência de Geografia no Ensino Fundamental I: um vídeo 360º visto com o dispositivo Cardboard leva os alunos às Cataratas do Iguaçu para discutir sustentabilidade e preservação ambiental.</p>
+<p class="venue"><span data-i18n="pt">Revista Inovação, Projetos e Tecnologias (IPTEC), v. 13, n. 1, p. 1–20, e27746</span><span data-i18n="en">IPTEC Journal (Revista Inovação, Projetos e Tecnologias), v. 13, no. 1, pp. 1–20, e27746</span></p>
+<p class="body-sm"><span data-i18n="pt">Relato de experiência de Geografia no Ensino Fundamental I: um vídeo 360º visto com o dispositivo Cardboard leva os alunos às Cataratas do Iguaçu para discutir sustentabilidade e preservação ambiental.</span><span data-i18n="en">Experience report from an elementary school Geography class: a 360° video viewed with a Cardboard headset takes students to Iguaçu Falls to discuss sustainability and environmental preservation.</span></p>
 <div class="actions">
-<a href="#artigos" class="btn btn--sm btn--primary">Abrir PDF</a>
-<a href="https://doi.org/10.5585/2025.27746" class="btn btn--sm">Ver DOI</a>
+<a href="assets/artigos/2025-iptec-expedicao-virtual-cataratas.pdf" class="btn btn--sm btn--primary" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> <span data-i18n="pt">Abrir PDF</span><span data-i18n="en">Open PDF</span></a>
+<a href="https://doi.org/10.5585/2025.27746" class="btn btn--sm" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> <span data-i18n="pt">Ver DOI</span><span data-i18n="en">View DOI</span></a>
 </div>
 </div>
 </article>
 <article class="item-card">
 <div class="article-meta">
-<span class="pill pill--accent">Congresso</span>
-<span>out. 2024</span>
-<span>Português</span>
+<span class="pill pill--accent"><span data-i18n="pt">Congresso</span><span data-i18n="en">Conference</span></span>
+<span><span data-i18n="pt">out. 2024</span><span data-i18n="en">Oct 2024</span></span>
+<span><span data-i18n="pt">Português</span><span data-i18n="en">Portuguese</span></span>
 </div>
 <div class="item-card__body">
 <h2 class="card-title">Uma expedição virtual às Cataratas do Iguaçu com alunos do Ensino Fundamental I: relato de experiência</h2>
 <p class="authors">Lucia Renata da Silva Butzen, Fabrício Baron Mussi, <strong>Alan de Oliveira Lee</strong></p>
-<p class="venue">Anais do XII SINGEP-CIK · UNINOVE, São Paulo, SP</p>
-<p class="body-sm">Relato de experiência apresentado no congresso: realidade virtual na disciplina de Geografia, com uma imersão nas Cataratas do Iguaçu para trabalhar sustentabilidade com alunos do Ensino Fundamental I.</p>
+<p class="venue"><span data-i18n="pt">Anais do XII SINGEP-CIK · UNINOVE, São Paulo, SP</span><span data-i18n="en">XII SINGEP-CIK Proceedings · UNINOVE, São Paulo, Brazil</span></p>
+<p class="body-sm"><span data-i18n="pt">Relato de experiência apresentado no congresso: realidade virtual na disciplina de Geografia, com uma imersão nas Cataratas do Iguaçu para trabalhar sustentabilidade com alunos do Ensino Fundamental I.</span><span data-i18n="en">Experience report presented at the conference: virtual reality in Geography classes, with an immersion in Iguaçu Falls to teach sustainability to elementary school students.</span></p>
 <div class="actions">
-<a href="#artigos" class="btn btn--sm btn--primary">Abrir PDF</a>
+<a href="assets/artigos/2024-singep-expedicao-virtual-cataratas.pdf" class="btn btn--sm btn--primary" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> <span data-i18n="pt">Abrir PDF</span><span data-i18n="en">Open PDF</span></a>
 </div>
 </div>
 </article>
 <article class="item-card">
 <div class="article-meta">
-<span class="pill pill--accent">Congresso</span>
+<span class="pill pill--accent"><span data-i18n="pt">Congresso</span><span data-i18n="en">Conference</span></span>
 <span>2023</span>
-<span>Inglês</span>
+<span><span data-i18n="pt">Inglês</span><span data-i18n="en">English</span></span>
 </div>
 <div class="item-card__body">
 <h2 class="card-title">Development of a 3D Graphic Interface for Monitoring Generating Units at UHE Itaipu</h2>
 <p class="authors"><strong>Alan de Oliveira Lee</strong>, Edson Luis Marques, Adriano Peretti da Silva Santos</p>
-<p class="venue">CCS 2023 — Conference on Complex Systems · Salvador, BA</p>
-<p class="body-sm">Implantação de gêmeos digitais em uma interface homem-máquina 3D para monitorar os 20 geradores da usina de Itaipu, integrada ao software SOMA e ao sistema Matrix-UG.</p>
+<p class="venue"><span data-i18n="pt">CCS 2023 — Conference on Complex Systems · Salvador, BA</span><span data-i18n="en">CCS 2023 — Conference on Complex Systems · Salvador, Brazil</span></p>
+<p class="body-sm"><span data-i18n="pt">Implantação de gêmeos digitais em uma interface homem-máquina 3D para monitorar os 20 geradores da usina de Itaipu, integrada ao software SOMA e ao sistema Matrix-UG.</span><span data-i18n="en">Deployment of digital twins in a 3D human-machine interface that monitors the 20 generators of the Itaipu power plant, integrated with the SOMA software and the Matrix-UG system.</span></p>
 <div class="actions">
-<a href="#artigos" class="btn btn--sm btn--primary">Abrir PDF</a>
+<a href="assets/artigos/2023-ccs-3d-interface-generating-units.pdf" class="btn btn--sm btn--primary" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> <span data-i18n="pt">Abrir PDF</span><span data-i18n="en">Open PDF</span></a>
 </div>
 </div>
 </article>
 <article class="item-card">
 <div class="article-meta">
-<span class="pill pill--accent">Congresso</span>
-<span>nov. 2023</span>
-<span>Português</span>
+<span class="pill pill--accent"><span data-i18n="pt">Congresso</span><span data-i18n="en">Conference</span></span>
+<span><span data-i18n="pt">nov. 2023</span><span data-i18n="en">Nov 2023</span></span>
+<span><span data-i18n="pt">Português</span><span data-i18n="en">Portuguese</span></span>
 </div>
 <div class="item-card__body">
 <h2 class="card-title">Desenvolvimento de interface gráfica 3D de monitoramento das unidades geradoras da UHE Itaipu</h2>
 <p class="authors">Edson Luis Marques, Adriano Peretti da Silva Santos, <strong>Alan de Oliveira Lee</strong>, Julio Cesar Gracino Gonçalves, Nilton Sergio Ramos Quoirin, André Tomaz de Carvalho, Hugo Mauricio Zárate Duarte, Yuri Fernando Tiecher Sefrin</p>
-<p class="venue">XXVII SNPTEE — Seminário Nacional de Produção e Transmissão de Energia Elétrica · Brasília, DF</p>
-<p class="body-sm">Experiência da Itaipu com gêmeos digitais em uma interface homem-máquina 3D para monitorar a condição dos hidrogeradores: projetos de P&amp;D, preparação dos modelos, navegação 3D e monitoramento em tempo real.</p>
+<p class="venue"><span data-i18n="pt">XXVII SNPTEE — Seminário Nacional de Produção e Transmissão de Energia Elétrica · Brasília, DF</span><span data-i18n="en">XXVII SNPTEE — National Seminar on Electric Power Generation and Transmission · Brasília, Brazil</span></p>
+<p class="body-sm"><span data-i18n="pt">Experiência da Itaipu com gêmeos digitais em uma interface homem-máquina 3D para monitorar a condição dos hidrogeradores: projetos de P&amp;D, preparação dos modelos, navegação 3D e monitoramento em tempo real.</span><span data-i18n="en">Itaipu's experience with digital twins in a 3D human-machine interface that monitors the condition of its hydrogenerators: R&amp;D projects, model preparation, 3D navigation and real-time monitoring.</span></p>
 <div class="actions">
-<a href="#artigos" class="btn btn--sm btn--primary">Abrir PDF</a>
+<a href="assets/artigos/2023-snptee-interface-3d-unidades-geradoras.pdf" class="btn btn--sm btn--primary" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> <span data-i18n="pt">Abrir PDF</span><span data-i18n="en">Open PDF</span></a>
 </div>
 </div>
 </article>
@@ -171,7 +184,7 @@
 <footer class="site-footer">
 <div class="container">
 <span>© 2026 Alan de Oliveira Lee</span>
-<a href="#topo">Voltar ao topo</a>
+<a href="#topo"><span data-i18n="pt">Voltar ao topo</span><span data-i18n="en">Back to top</span></a>
 </div>
 </footer>
 </div>

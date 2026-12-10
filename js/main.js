@@ -18,7 +18,11 @@
     var setOpen = function (open) {
       header.classList.toggle('is-open', open);
       menuBtn.setAttribute('aria-expanded', String(open));
-      menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      var en = root.getAttribute('data-lang') === 'en';
+      var label = open ? (en ? 'Close menu' : 'Fechar menu') : (en ? 'Open menu' : 'Abrir menu');
+      menuBtn.setAttribute('aria-label', label);
+      menuBtn.dataset.ptAriaLabel = open ? 'Fechar menu' : 'Abrir menu';
+      menuBtn.setAttribute('data-en-aria-label', open ? 'Close menu' : 'Open menu');
     };
     menuBtn.addEventListener('click', function () {
       setOpen(!header.classList.contains('is-open'));
@@ -29,17 +33,42 @@
   }
 
   // ---- PT / EN -------------------------------------------------------------
-  // Only Portuguese copy exists for now; the switch keeps its pressed state.
-  document.querySelectorAll('.lang-toggle').forEach(function (group) {
-    var buttons = group.querySelectorAll('button');
-    buttons.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        document.querySelectorAll('.lang-toggle button').forEach(function (b) {
-          b.setAttribute('aria-pressed', String(b.dataset.lang === btn.dataset.lang));
-        });
+  // Both languages are in the markup ([data-i18n] spans); CSS shows the one matching
+  // <html data-lang>. Attributes with an English variant carry data-en-<attr>.
+  var I18N_ATTRS = ['aria-label', 'alt', 'title'];
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var original = {
+    title: root.dataset.titlePt || document.title,
+    desc: metaDesc ? metaDesc.getAttribute('content') : ''
+  };
+
+  var applyLang = function (lang) {
+    var en = lang === 'en';
+    root.setAttribute('data-lang', en ? 'en' : 'pt');
+    root.setAttribute('lang', en ? 'en' : 'pt-BR');
+    document.title = en && root.dataset.titleEn ? root.dataset.titleEn : original.title;
+    if (metaDesc) metaDesc.setAttribute('content', en && root.dataset.descEn ? root.dataset.descEn : original.desc);
+
+    I18N_ATTRS.forEach(function (name) {
+      document.querySelectorAll('[data-en-' + name + ']').forEach(function (el) {
+        var key = 'pt' + name.replace(/-./g, function (m) { return m[1].toUpperCase(); });
+        if (!(key in el.dataset)) el.dataset[key] = el.getAttribute(name) || '';
+        el.setAttribute(name, en ? el.getAttribute('data-en-' + name) : el.dataset[key]);
       });
     });
+
+    document.querySelectorAll('.lang-toggle button').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.lang === (en ? 'en' : 'pt')));
+    });
+  };
+
+  document.querySelectorAll('.lang-toggle button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      applyLang(btn.dataset.lang);
+      try { localStorage.setItem('lang', btn.dataset.lang); } catch (e) {}
+    });
   });
+  applyLang(root.getAttribute('data-lang'));
 
   // ---- Scroll-spy (home only) ---------------------------------------------
   var spyLinks = document.querySelectorAll('[data-spy]');

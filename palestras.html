@@ -1,10 +1,22 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR" data-theme="light" data-lang="pt" data-title-pt="Palestras — Alan Lee" data-title-en="Talks — Alan Lee" data-desc-en="Talks by Alan Lee on digital twins, serious games and game development for industry.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Palestras — Alan Lee</title>
-<meta name="description" content="Alan de Oliveira Lee — desenvolvedor de software, do backend ao 3D em tempo real.">
+<meta name="description" content="Palestras de Alan Lee sobre gêmeos digitais, jogos sérios e desenvolvimento de jogos para a indústria.">
+<meta name="author" content="Alan de Oliveira Lee">
+<link rel="canonical" href="https://alanlee1.github.io/palestras.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Palestras — Alan Lee">
+<meta property="og:description" content="Palestras de Alan Lee sobre gêmeos digitais, jogos sérios e desenvolvimento de jogos para a indústria.">
+<meta property="og:url" content="https://alanlee1.github.io/palestras.html">
+<meta property="og:image" content="https://alanlee1.github.io/assets/img/home/foto.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f0f0e8">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <script src="js/theme-init.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,51 +27,52 @@
 <div class="page" id="topo">
 <svg class="page-bg" aria-hidden="true" focusable="false"><defs><pattern id="bgIso" width="60" height="34.64" patternUnits="userSpaceOnUse"><path d="M0 0L60 34.64M0 34.64L60 0" stroke="currentColor" fill="none" stroke-width="1"/></pattern><linearGradient id="bgFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="0.13" stop-color="#fff"/><stop offset="0.24" stop-color="#262626"/><stop offset="0.76" stop-color="#262626"/><stop offset="0.87" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="bgMask"><rect width="100%" height="100%" fill="url(#bgFade)"/></mask></defs><rect width="100%" height="100%" fill="url(#bgIso)" mask="url(#bgMask)" opacity="0.4"/></svg>
 
+<a class="skip-link" href="#conteudo"><span data-i18n="pt">Pular para o conteúdo</span><span data-i18n="en">Skip to content</span></a>
 <header class="site-header">
 <div class="container site-header__inner">
 <a href="index.html" class="brand">Alan Lee</a>
-<nav class="main-nav" aria-label="Principal">
+<nav class="main-nav" aria-label="Principal" data-en-aria-label="Main">
 <a href="index.html">Home</a>
-<a href="index.html#sobre">Sobre</a>
+<a href="index.html#sobre"><span data-i18n="pt">Sobre</span><span data-i18n="en">About</span></a>
 <a href="index.html#stack">Stack</a>
-<a href="index.html#trajetoria">Trajetória</a>
-<a href="index.html#portfolio" aria-current="page">Portfólio</a>
-<a href="index.html#contato">Contato</a>
+<a href="index.html#trajetoria"><span data-i18n="pt">Trajetória</span><span data-i18n="en">Journey</span></a>
+<a href="index.html#portfolio" aria-current="page"><span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></a>
+<a href="index.html#contato"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
 </nav>
 <div class="header-tools">
-<div class="lang-toggle" role="group" aria-label="Idioma">
-<button type="button" data-lang="pt" aria-pressed="true">PT</button>
-<button type="button" data-lang="en" aria-pressed="false">EN</button>
+<div class="lang-toggle" role="group" aria-label="Idioma" data-en-aria-label="Language">
+<button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" title="Português">PT</button>
+<button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
 </div>
-<button type="button" class="icon-btn" data-theme-toggle aria-label="Alternar tema claro e escuro"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-<button type="button" class="icon-btn icon-btn--square menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button type="button" class="icon-btn" data-theme-toggle aria-label="Alternar tema claro e escuro" data-en-aria-label="Toggle light and dark theme"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+<button type="button" class="icon-btn icon-btn--square menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu" data-en-aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
 <div class="mobile-menu" id="mobile-menu">
-<nav aria-label="Principal (celular)">
+<nav aria-label="Principal (celular)" data-en-aria-label="Main (mobile)">
 <a href="index.html">Home</a>
-<a href="index.html#sobre">Sobre</a>
+<a href="index.html#sobre"><span data-i18n="pt">Sobre</span><span data-i18n="en">About</span></a>
 <a href="index.html#stack">Stack</a>
-<a href="index.html#trajetoria">Trajetória</a>
-<a href="index.html#portfolio" aria-current="page">Portfólio</a>
-<a href="index.html#contato">Contato</a>
+<a href="index.html#trajetoria"><span data-i18n="pt">Trajetória</span><span data-i18n="en">Journey</span></a>
+<a href="index.html#portfolio" aria-current="page"><span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></a>
+<a href="index.html#contato"><span data-i18n="pt">Contato</span><span data-i18n="en">Contact</span></a>
 </nav>
-<div class="lang-toggle" role="group" aria-label="Idioma">
-<button type="button" data-lang="pt" aria-pressed="true">PT</button>
-<button type="button" data-lang="en" aria-pressed="false">EN</button>
+<div class="lang-toggle" role="group" aria-label="Idioma" data-en-aria-label="Language">
+<button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" title="Português">PT</button>
+<button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
 </div>
 </div>
 </header>
 
-<main id="palestras">
+<main id="conteudo">
 <section class="page-hero">
 <div class="container page-hero__inner">
 <img class="deco only-light page-hero__deco--mic" src="assets/illustrations/mic-light.svg" alt="" aria-hidden="true">
 <img class="deco only-dark page-hero__deco--mic" src="assets/illustrations/mic-dark.svg" alt="" aria-hidden="true">
-<a href="index.html#portfolio" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> Portfólio</a>
-<h1 class="display">Palestras</h1>
-<p class="lead">Apresentações e palestras, com imagem, título e descrição de cada uma.</p>
-<p class="small muted">6 palestras</p>
+<a href="index.html#portfolio" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> <span data-i18n="pt">Portfólio</span><span data-i18n="en">Portfolio</span></a>
+<h1 class="display"><span data-i18n="pt">Palestras</span><span data-i18n="en">Talks</span></h1>
+<p class="lead"><span data-i18n="pt">Apresentações e palestras, com imagem, título e descrição de cada uma.</span><span data-i18n="en">Talks and presentations, each with a photo, title and description.</span></p>
+<p class="small muted"><span data-i18n="pt">6 palestras</span><span data-i18n="en">6 talks</span></p>
 </div>
 </section>
 <section class="has-skyline">
@@ -71,12 +84,12 @@
 <span class="talk-tag">Latinoware</span>
 <span class="talk-year">2026</span>
 </div>
-<h2 class="card-title">Do vertedouro ao navegador: Um gêmeo digital de Itaipu utilizando Unity, Cesium e WebGL</h2>
-<p class="authors">Congresso Latino-Americano de Software Livre e Tecnologias Abertas</p>
-<p class="body-sm justify">Foi apresentado o desenvolvimento do Gêmeo Digital para Segurança de Barragens (GDSB), um MVP do vertedouro de Itaipu que roda direto no navegador, sem instalação. A palestra abordou o contexto de gêmeos digitais e os módulos da plataforma: dados operativos, instrumentação, imagens 360°, análise de risco e simulação, além de ferramentas como plano de corte e régua 3D. Detalhou o pipeline do cenário, da captura LiDAR e do modelo BIM até a otimização na Unity, que reduziu o modelo de 48 para 4 milhões de polígonos, e do terreno em Cesium e 3D Tiles. Encerrou com a programação em Unity e a comunicação com a aplicação web, por meio de agregador de eventos e ponte jslib.</p>
-<a href="#palestras" class="btn btn--sm" style="align-self:flex-start;margin-top:4px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg> Assistir no YouTube</a>
+<h2 class="card-title"><span data-i18n="pt">Do vertedouro ao navegador: Um gêmeo digital de Itaipu utilizando Unity, Cesium e WebGL</span><span data-i18n="en">From spillway to browser: an Itaipu digital twin with Unity, Cesium and WebGL</span></h2>
+<p class="authors"><span data-i18n="pt">Congresso Latino-Americano de Software Livre e Tecnologias Abertas</span><span data-i18n="en">Latin American Congress on Free Software and Open Technologies</span></p>
+<p class="body-sm justify"><span data-i18n="pt">Foi apresentado o desenvolvimento do Gêmeo Digital para Segurança de Barragens (GDSB), um MVP do vertedouro de Itaipu que roda direto no navegador, sem instalação. A palestra abordou o contexto de gêmeos digitais e os módulos da plataforma: dados operativos, instrumentação, imagens 360°, análise de risco e simulação, além de ferramentas como plano de corte e régua 3D. Detalhou o pipeline do cenário, da captura LiDAR e do modelo BIM até a otimização na Unity, que reduziu o modelo de 48 para 4 milhões de polígonos, e do terreno em Cesium e 3D Tiles. Encerrou com a programação em Unity e a comunicação com a aplicação web, por meio de agregador de eventos e ponte jslib.</span><span data-i18n="en">This talk presented the Digital Twin for Dam Safety (GDSB), an MVP of the Itaipu spillway that runs directly in the browser with no installation. It covered the context of digital twins and the platform modules: operational data, instrumentation, 360° imagery, risk analysis and simulation, plus tools such as a section plane and a 3D ruler. It detailed the scene pipeline, from LiDAR capture and the BIM model to optimization in Unity, which cut the model from 48 to 4 million polygons, and the terrain in Cesium and 3D Tiles. It closed with the Unity programming and the communication with the web application through an event aggregator and a jslib bridge.</span></p>
+<a href="https://youtu.be/Zr6toBZieGY?t=29077" class="btn btn--sm talk-card__yt" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg> <span data-i18n="pt">Assistir no YouTube</span><span data-i18n="en">Watch on YouTube</span></a>
 </div>
-<div class="media talk-card__media"><img src="assets/img/palestras/2026-latinoware.jpg" alt="Foto da palestra Do vertedouro ao navegador: Um gêmeo digital de Itaipu utilizando Unity, Cesium e WebGL (Latinoware 2026)" loading="lazy" style="object-position:50% 45%"></div>
+<div class="media talk-card__media"><img src="assets/img/palestras/2026-latinoware.jpg" alt="Foto da palestra Do vertedouro ao navegador: Um gêmeo digital de Itaipu utilizando Unity, Cesium e WebGL (Latinoware 2026)" data-en-alt="Photo from the talk From spillway to browser: an Itaipu digital twin with Unity, Cesium and WebGL (Latinoware 2026)" loading="lazy" style="object-position:50% 45%"></div>
 </article>
 <article class="item-card">
 <div class="item-card__body talk-card__body">
@@ -84,11 +97,11 @@
 <span class="talk-tag">IEEE</span>
 <span class="talk-year">2025</span>
 </div>
-<h2 class="card-title">Conexões Digitais: Pesquisa e Desenvolvimento em Digital Twins</h2>
-<p class="authors">Instituto de Engenheiros Eletricistas e Eletrônicos · Evento Itaipu Parquetec e IEEE</p>
-<p class="body-sm justify">Foi apresentado um panorama sobre pesquisa e desenvolvimento em Gêmeos Digitais (Digital Twins), partindo da missão do CEASB e do Laboratório de Ambientes Virtuais do Itaipu Parquetec. A palestra cobriu os fundamentos do tema (definições, modelo de cinco dimensões, classificações e características) e um case prático, o Digital Shadow da Unidade Geradora de Itaipu, com seu workflow e seus desafios. Encerrou com a perspectiva do Gêmeo Digital da Barragem de Itaipu e as formas de cada área se envolver.</p>
+<h2 class="card-title"><span data-i18n="pt">Conexões Digitais: Pesquisa e Desenvolvimento em Digital Twins</span><span data-i18n="en">Digital Connections: Research and Development in Digital Twins</span></h2>
+<p class="authors"><span data-i18n="pt">Instituto de Engenheiros Eletricistas e Eletrônicos · Evento Itaipu Parquetec e IEEE</span><span data-i18n="en">Institute of Electrical and Electronics Engineers · Itaipu Parquetec and IEEE event</span></p>
+<p class="body-sm justify"><span data-i18n="pt">Foi apresentado um panorama sobre pesquisa e desenvolvimento em Gêmeos Digitais (Digital Twins), partindo da missão do CEASB e do Laboratório de Ambientes Virtuais do Itaipu Parquetec. A palestra cobriu os fundamentos do tema (definições, modelo de cinco dimensões, classificações e características) e um case prático, o Digital Shadow da Unidade Geradora de Itaipu, com seu workflow e seus desafios. Encerrou com a perspectiva do Gêmeo Digital da Barragem de Itaipu e as formas de cada área se envolver.</span><span data-i18n="en">This talk gave an overview of research and development in digital twins, starting from the mission of CEASB and the Virtual Environments Lab at Itaipu Parquetec. It covered the fundamentals (definitions, the five-dimension model, classifications and characteristics) and a practical case, the Itaipu Generating Unit Digital Shadow, with its workflow and challenges. It closed with the outlook for the Itaipu Dam Digital Twin and how each team can get involved.</span></p>
 </div>
-<div class="media talk-card__media"><img src="assets/img/palestras/2025-ieee.jpg" alt="Foto da palestra Conexões Digitais: Pesquisa e Desenvolvimento em Digital Twins (IEEE 2025)" loading="lazy" style="object-position:65% 50%"></div>
+<div class="media talk-card__media"><img src="assets/img/palestras/2025-ieee.jpg" alt="Foto da palestra Conexões Digitais: Pesquisa e Desenvolvimento em Digital Twins (IEEE 2025)" data-en-alt="Photo from the talk Digital Connections: Research and Development in Digital Twins (IEEE 2025)" loading="lazy" style="object-position:65% 50%"></div>
 </article>
 <article class="item-card">
 <div class="item-card__body talk-card__body">
@@ -96,12 +109,11 @@
 <span class="talk-tag">Latinoware</span>
 <span class="talk-year">2025</span>
 </div>
-<h2 class="card-title">Desenvolvimento de jogos sérios aplicados a usinas hidrelétricas</h2>
-<p class="authors">Congresso Latino-Americano de Software Livre e Tecnologias Abertas</p>
-<p class="body-sm justify">Foi apresentado o desenvolvimento de jogos sérios aplicados a usinas hidrelétricas, percorrendo os fundamentos de game design, arte 3D e programação, e o conceito de jogos sérios como aplicações com propósito além do entretenimento. A palestra foi ilustrada por dois estudos de caso desenvolvidos no CEASB (Itaipu Parquetec): o Projeto PGSEC, uma plataforma de gestão de conhecimento 3D para as chaves seccionadoras da subestação isolada a gás (GIS) de Itaipu, e o Digital Shadow da Unidade Geradora, com mapa de cores para visualização em tempo real de cerca de 500 sensores, usando shaders na Unity.</p>
-<a href="#palestras" class="btn btn--sm" style="align-self:flex-start;margin-top:4px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg> Assistir no YouTube</a>
+<h2 class="card-title"><span data-i18n="pt">Desenvolvimento de jogos sérios aplicados a usinas hidrelétricas</span><span data-i18n="en">Serious game development for hydropower plants</span></h2>
+<p class="authors"><span data-i18n="pt">Congresso Latino-Americano de Software Livre e Tecnologias Abertas</span><span data-i18n="en">Latin American Congress on Free Software and Open Technologies</span></p>
+<p class="body-sm justify"><span data-i18n="pt">Foi apresentado o desenvolvimento de jogos sérios aplicados a usinas hidrelétricas, percorrendo os fundamentos de game design, arte 3D e programação, e o conceito de jogos sérios como aplicações com propósito além do entretenimento. A palestra foi ilustrada por dois estudos de caso desenvolvidos no CEASB (Itaipu Parquetec): o Projeto PGSEC, uma plataforma de gestão de conhecimento 3D para as chaves seccionadoras da subestação isolada a gás (GIS) de Itaipu, e o Digital Shadow da Unidade Geradora, com mapa de cores para visualização em tempo real de cerca de 500 sensores, usando shaders na Unity.</span><span data-i18n="en">This talk presented serious game development for hydropower plants, covering the fundamentals of game design, 3D art and programming, and the idea of serious games as applications with a purpose beyond entertainment. It was illustrated by two case studies built at CEASB (Itaipu Parquetec): the PGSEC project, a 3D knowledge management platform for the disconnect switches of Itaipu's gas-insulated substation (GIS), and the Generating Unit Digital Shadow, with a color map for real-time visualization of about 500 sensors using shaders in Unity.</span></p>
 </div>
-<div class="media talk-card__media"><img src="assets/img/palestras/2025-latinoware.jpg" alt="Foto da palestra Desenvolvimento de jogos sérios aplicados a usinas hidrelétricas (Latinoware 2025)" loading="lazy" style="object-position:50% 40%"></div>
+<div class="media talk-card__media"><img src="assets/img/palestras/2025-latinoware.jpg" alt="Foto da palestra Desenvolvimento de jogos sérios aplicados a usinas hidrelétricas (Latinoware 2025)" data-en-alt="Photo from the talk Serious game development for hydropower plants (Latinoware 2025)" loading="lazy" style="object-position:50% 40%"></div>
 </article>
 <article class="item-card">
 <div class="item-card__body talk-card__body">
@@ -109,11 +121,12 @@
 <span class="talk-tag">Latinoware</span>
 <span class="talk-year">2024</span>
 </div>
-<h2 class="card-title">Game Dev para a Indústria</h2>
-<p class="authors">Congresso Latino-Americano de Software Livre e Tecnologias Abertas</p>
-<p class="body-sm justify">Foi apresentado um panorama de desenvolvimento de jogos voltado para a indústria, percorrendo a evolução histórica, o pipeline de arte 3D, game design, programação e game engines, além do mercado de trabalho. A palestra também mostrou o workflow utilizado no Itaipu Parquetec (CAD, Blender, Substance Painter e Unity) e dois projetos desenvolvidos: o Digital Shadow da Unidade Geradora de Itaipu e o Simulador da Revisão do Acionamento Hidráulico dos Disjuntores.</p>
+<h2 class="card-title"><span data-i18n="pt">Game Dev para a Indústria</span><span data-i18n="en">Game Dev for Industry</span></h2>
+<p class="authors"><span data-i18n="pt">Congresso Latino-Americano de Software Livre e Tecnologias Abertas</span><span data-i18n="en">Latin American Congress on Free Software and Open Technologies</span></p>
+<p class="body-sm justify"><span data-i18n="pt">Foi apresentado um panorama de desenvolvimento de jogos voltado para a indústria, percorrendo a evolução histórica, o pipeline de arte 3D, game design, programação e game engines, além do mercado de trabalho. A palestra também mostrou o workflow utilizado no Itaipu Parquetec (CAD, Blender, Substance Painter e Unity) e dois projetos desenvolvidos: o Digital Shadow da Unidade Geradora de Itaipu e o Simulador da Revisão do Acionamento Hidráulico dos Disjuntores.</span><span data-i18n="en">This talk gave an overview of game development for industry, covering its history, the 3D art pipeline, game design, programming and game engines, as well as the job market. It also showed the workflow used at Itaipu Parquetec (CAD, Blender, Substance Painter and Unity) and two projects: the Itaipu Generating Unit Digital Shadow and the Circuit Breaker Hydraulic Drive Overhaul Simulator.</span></p>
+<a href="https://youtu.be/TTD36SA_iRk?t=6385" class="btn btn--sm talk-card__yt" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg> <span data-i18n="pt">Assistir no YouTube</span><span data-i18n="en">Watch on YouTube</span></a>
 </div>
-<div class="media talk-card__media"><img src="assets/img/palestras/2024-latinoware.jpg" alt="Foto da palestra Game Dev para a Indústria (Latinoware 2024)" loading="lazy" style="object-position:75% 40%"></div>
+<div class="media talk-card__media"><img src="assets/img/palestras/2024-latinoware.jpg" alt="Foto da palestra Game Dev para a Indústria (Latinoware 2024)" data-en-alt="Photo from the talk Game Dev for Industry (Latinoware 2024)" loading="lazy" style="object-position:75% 40%"></div>
 </article>
 <article class="item-card">
 <div class="item-card__body talk-card__body">
@@ -121,28 +134,28 @@
 <span class="talk-tag">ConTECE</span>
 <span class="talk-year">2023</span>
 </div>
-<h2 class="card-title">Desenvolvimento de Jogos</h2>
-<p class="authors">Congresso de Tecnologias, Engenharias e Ciências Exatas · Unioeste (Universidade Estadual do Oeste do Paraná). Evento acadêmico e científico promovido pela Universidade</p>
-<p class="body-sm justify">Foi apresentado um panorama introdutório sobre desenvolvimento de jogos, abordando as áreas de conhecimento envolvidas na sua criação, a programação e as game engines, e as áreas de atuação que vão além do entretenimento. Além de demonstrar um estudo de caso de projeto aplicado ao Parque Tecnológico Itaipu: um sistema 3D, desenvolvido em CAD, Blender e Unity, para o monitoramento em tempo real das unidades geradoras da usina, com mais de 400 sensores.</p>
+<h2 class="card-title"><span data-i18n="pt">Desenvolvimento de Jogos</span><span data-i18n="en">Game Development</span></h2>
+<p class="authors"><span data-i18n="pt">Congresso de Tecnologias, Engenharias e Ciências Exatas · Unioeste (Universidade Estadual do Oeste do Paraná). Evento acadêmico e científico promovido pela Universidade</span><span data-i18n="en">Congress on Technology, Engineering and Exact Sciences · Unioeste (Western Paraná State University). Academic and scientific event hosted by the university</span></p>
+<p class="body-sm justify"><span data-i18n="pt">Foi apresentado um panorama introdutório sobre desenvolvimento de jogos, abordando as áreas de conhecimento envolvidas na sua criação, a programação e as game engines, e as áreas de atuação que vão além do entretenimento. Além de demonstrar um estudo de caso de projeto aplicado ao Parque Tecnológico Itaipu: um sistema 3D, desenvolvido em CAD, Blender e Unity, para o monitoramento em tempo real das unidades geradoras da usina, com mais de 400 sensores.</span><span data-i18n="en">This talk gave an introductory overview of game development, covering the fields of knowledge involved, programming and game engines, and career paths beyond entertainment. It also presented a case study from Itaipu Technology Park: a 3D system built with CAD, Blender and Unity for real-time monitoring of the plant's generating units, with more than 400 sensors.</span></p>
 </div>
-<div class="media talk-card__media talk-card__media--contain"><img src="assets/img/palestras/2023-contece.jpg" alt="Foto da palestra Desenvolvimento de Jogos (ConTECE 2023)" loading="lazy" style="object-position:50% 50%"></div>
+<div class="media talk-card__media talk-card__media--contain"><img src="assets/img/palestras/2023-contece.jpg" alt="Foto da palestra Desenvolvimento de Jogos (ConTECE 2023)" data-en-alt="Photo from the talk Game Development (ConTECE 2023)" loading="lazy" style="object-position:50% 50%"></div>
 </article>
 <article class="item-card">
 <div class="item-card__body talk-card__body">
 <div class="talk-head">
-<span class="talk-tag">Semana Acadêmica</span>
+<span class="talk-tag"><span data-i18n="pt">Semana Acadêmica</span><span data-i18n="en">Academic Week</span></span>
 <span class="talk-year">2023</span>
 </div>
-<h2 class="card-title">Desenvolvimento de Jogos</h2>
-<p class="authors">IFPR (Instituto Federal do Paraná) · Evento acadêmico para graduandos do curso de Análise e Desenvolvimento de Sistemas</p>
-<p class="body-sm justify">Foi apresentado um panorama introdutório sobre desenvolvimento de jogos, percorrendo desde a evolução histórica da área até o pipeline de arte 3D, a parte técnica da programação, o mercado de trabalho e o workflow utilizado no Parque Tecnológico Itaipu.</p>
+<h2 class="card-title"><span data-i18n="pt">Desenvolvimento de Jogos</span><span data-i18n="en">Game Development</span></h2>
+<p class="authors"><span data-i18n="pt">IFPR (Instituto Federal do Paraná) · Evento acadêmico para graduandos do curso de Análise e Desenvolvimento de Sistemas</span><span data-i18n="en">IFPR (Federal Institute of Paraná) · Academic event for Systems Analysis and Development students</span></p>
+<p class="body-sm justify"><span data-i18n="pt">Foi apresentado um panorama introdutório sobre desenvolvimento de jogos, percorrendo desde a evolução histórica da área até o pipeline de arte 3D, a parte técnica da programação, o mercado de trabalho e o workflow utilizado no Parque Tecnológico Itaipu.</span><span data-i18n="en">This talk gave an introductory overview of game development, from the history of the field to the 3D art pipeline, the technical side of programming, the job market and the workflow used at Itaipu Technology Park.</span></p>
 </div>
-<div class="media talk-card__media"><img src="assets/img/palestras/2023-semana-academica-ifpr.jpg" alt="Foto da palestra Desenvolvimento de Jogos (Semana Acadêmica 2023)" loading="lazy" style="object-position:50% 50%"></div>
+<div class="media talk-card__media"><img src="assets/img/palestras/2023-semana-academica-ifpr.jpg" alt="Foto da palestra Desenvolvimento de Jogos (Semana Acadêmica 2023)" data-en-alt="Photo from the talk Game Development (Academic Week 2023)" loading="lazy" style="object-position:50% 50%"></div>
 </article>
 </div>
 <div class="container events">
-<h2>Eventos de que participei</h2>
-<p>Congressos, feiras e encontros em que estive presente.</p>
+<h2><span data-i18n="pt">Eventos de que participei</span><span data-i18n="en">Events I attended</span></h2>
+<p><span data-i18n="pt">Congressos, feiras e encontros em que estive presente.</span><span data-i18n="en">Conferences, fairs and meetups I've been to.</span></p>
 <ul>
 <li>
 <span class="events__date">[Mês e ano]</span>
@@ -184,7 +197,7 @@
 <footer class="site-footer">
 <div class="container">
 <span>© 2026 Alan de Oliveira Lee</span>
-<a href="#topo">Voltar ao topo</a>
+<a href="#topo"><span data-i18n="pt">Voltar ao topo</span><span data-i18n="en">Back to top</span></a>
 </div>
 </footer>
 </div>

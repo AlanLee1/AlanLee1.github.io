@@ -1,7 +1,14 @@
-// Runs in <head> before paint so the page never flashes the wrong theme.
+// Runs in <head> before paint so the page never flashes the wrong theme or language.
+// Defaults: light theme, Portuguese. A choice made with the toggles is remembered.
 (function () {
-  var saved = null;
-  try { saved = localStorage.getItem('theme'); } catch (e) {}
-  var theme = saved || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  document.documentElement.setAttribute('data-theme', theme);
+  var root = document.documentElement;
+  var theme = 'light';
+  var lang = 'pt';
+  try {
+    theme = localStorage.getItem('theme') || 'light';
+    lang = localStorage.getItem('lang') || 'pt';
+  } catch (e) {}
+  root.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
+  root.setAttribute('data-lang', lang === 'en' ? 'en' : 'pt');
+  root.setAttribute('lang', lang === 'en' ? 'en' : 'pt-BR');
 })();
