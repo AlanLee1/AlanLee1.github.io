@@ -23,9 +23,9 @@ Styles: `css/styles.css` (light/dark tokens at the top). Behaviour: `js/main.js`
 
 Until a file is added, a gray `[Imagem]` placeholder shows in its place. Each decorative illustration is simply hidden until its file exists.
 
-- `assets/img/foto.jpg`: home portrait
-- `assets/img/projetos/`: `gemeo-digital.jpg`, `turismo.jpg`, `plataforma.jpg`, `moradias.jpg`, `sombra-digital.jpg`
-- `assets/img/palestras/`: `latinoware-2026.jpg`, `ieee-2025.jpg`, `latinoware-2025.jpg`, `latinoware-2024.jpg`, `contece-2023.jpg`, `semana-academica-2023.jpg`
+- `assets/img/home/foto.jpg`: home portrait ✓
+- `assets/img/projetos/`: `gemeo-digital.jpg`, `turismo.jpg`, `plataforma.jpg`, `moradias.jpg`, `sombra.jpg` ✓
+- `assets/img/palestras/`: `2026-latinoware.jpg`, `2025-ieee.jpg`, `2025-latinoware.jpg`, `2024-latinoware.jpg`, `2023-contece.jpg`, `2023-semana-academica-ifpr.jpg` ✓
 - `assets/illustrations/`: `rotor-light.svg` / `rotor-dark.svg` (home hero), `mic-light.svg` / `mic-dark.svg` (Palestras)
 
 The ASP.NET, .NET Core and PostgreSQL icons load from the devicon CDN (jsDelivr). Every other icon is in `assets/icons/`.
